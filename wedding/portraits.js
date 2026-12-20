@@ -1,0 +1,1 @@
+window.photoSet=["assets/1063.jpg","assets/1354.jpg","assets/1315.jpg"]

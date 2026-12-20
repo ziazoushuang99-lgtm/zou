@@ -1,0 +1,19 @@
+.dayPage{background:#fcf9f5;padding-bottom:env(safe-area-inset-bottom)}
+.dayPage .nav{margin-bottom:0}
+.dayPlan{position:relative;width:100%;height:min(177.73333333333332vw,853.12px);color:#853932;letter-spacing:0;text-align:center;font-variant-numeric:lining-nums}
+.dayPlan::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:min(5.6vw,26.88px);background:linear-gradient(transparent,#fcf9f5);pointer-events:none}
+.dayPaper,.dayTitle,.dayDate,.dayVenue,.moment{position:absolute}
+.dayPaper{display:block;left:0;top:0;width:100%;height:100%}
+.dayTitle{width:62%;left:19%;height:6.2%;top:3.1%}
+.dayDate{width:100%;top:9.25%;font:min(4vw,19.2px)/1.2 Georgia,"Times New Roman",serif}
+.dayVenue{top:12.25%;width:100%;font:min(3.2vw,15.36px)/1.35 "Songti SC",STSong,SimSun,serif;letter-spacing:min(0.26666666666666666vw,1.28px)}
+.moment{white-space:nowrap;line-height:1.24;font-family:Georgia,"Times New Roman",serif;font-weight:600}
+.momentTime{font-size:min(4.266666666666667vw,20.48px);letter-spacing:min(0.06666666666666667vw,0.32px);font-variant-numeric:lining-nums tabular-nums}
+.momentName{font:600 min(3.8666666666666667vw,18.56px)/1.38 "Songti SC",STSong,SimSun,serif;letter-spacing:min(0.26666666666666666vw,1.28px)}
+.momentEnglish{font-size:min(3.3333333333333335vw,16px)}
+.moment0{top:18%;left:42%;text-align:left}
+.moment1{top:34.7%;left:1%;width:54%;text-align:center}
+.moment1 .momentTime{font-size:min(4vw,19.2px)}
+.moment2{top:60.1%;left:61.2%;text-align:left}
+.moment3{top:87.2%;right:62%;text-align:right}
+.momentTip{margin-top:min(2.1333333333333333vw,10.24px);font:normal min(2.933333333333333vw,14.08px)/1.45 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:0;text-align:center}
